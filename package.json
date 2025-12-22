@@ -1,0 +1,40 @@
+{
+  "name": "hostel-management",
+  "version": "0.1.0",
+  "description": "Minimal Node.js starter for hostel-management",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node test/test.js",
+    "seed:admin": "node src/scripts/seedAdmin.js",
+    "seed:setup": "node src/scripts/seedSetup.js",
+    "seed:setup:fresh": "node src/scripts/seedSetup.js --fresh",
+    "seed:demo": "node src/scripts/seedDemo.js",
+    "seed:demo:fresh": "node src/scripts/seedDemo.js --fresh",
+    "init-db": "node src/scripts/initDb.js"
+  },
+  "author": "Neeraj Reddy Mukkara",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.7.0",
+    "morgan": "^1.10.0",
+    "node-cron": "^3.0.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^3.23.8"
+  }
+}
